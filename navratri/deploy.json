@@ -1,0 +1,30 @@
+{
+  "name": "navratri-offer-website",
+  "version": "1.0.0",
+  "description": "Navratri Special Offer Website - Earn ₹320 by watching ads",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "build": "echo 'No build process needed - static website'",
+    "deploy": "echo 'Deploy to your hosting provider'"
+  },
+  "keywords": [
+    "navratri",
+    "offer",
+    "ads",
+    "website",
+    "festive",
+    "landing-page"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/navratri-offer-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/navratri-offer-website/issues"
+  },
+  "homepage": "https://yourusername.github.io/navratri-offer-website"
+}
